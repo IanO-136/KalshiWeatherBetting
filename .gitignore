@@ -1,0 +1,20 @@
+# Secrets. Never commit these!
+secrets/
+*.key
+*.pem
+.env
+
+# Data (big, and we can download it again)
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Python leftovers
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local notes, not part of the project
+CLAUDE.md

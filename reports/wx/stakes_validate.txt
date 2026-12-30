@@ -1,0 +1,28 @@
+== validate: events 2176 days 136 2026-04-01 to 2026-08-14
+same bets as the recorded test: True | same average: True
+
+F2, 12c: bets 377 on 129 days | average 3.68c (90% 0.23 to 7.08) | p 0.0391 | won 54% at average price 0.48
+  month {'2026-04': 4.8, '2026-05': 0.3, '2026-06': 10.1, '2026-07': -2.6, '2026-08': 2.1} | bets {'2026-04': 101, '2026-05': 99, '2026-06': 98, '2026-07': 59, '2026-08': 20}
+  kind {'high': (112, np.float64(5.8)), 'low': (265, np.float64(2.8))} | without best 3/5/10 days [np.float64(2.5), np.float64(1.8), np.float64(0.3)]
+
+12c, sharpening only (comparison, not judged): bets 284 on 119 days | average 3.38c (90% -1.57 to 8.44) | p 0.1308 | won 63% at average price 0.58
+  month {'2026-04': 8.5, '2026-05': -1.6, '2026-06': 8.5, '2026-07': -1.7, '2026-08': -3.4} | bets {'2026-04': 62, '2026-05': 74, '2026-06': 82, '2026-07': 45, '2026-08': 21}
+  kind {'high': (120, np.float64(6.4)), 'low': (164, np.float64(1.2))} | without best 3/5/10 days [np.float64(1.8), np.float64(0.8), np.float64(-1.4)]
+
+dollars over the whole period (low/high = 90% range)
+ buying  max_per_day  profit    low   high  per_month  return_pct  most_spent_in_a_day  usual_spent_on_bet_days  worst_day  worst_slide
+  quick            4    21.6   -8.6   51.8        4.8        10.6                  4.0                      1.2       -4.0         15.1
+  quick           20    27.0  -40.1   90.9        6.0         6.9                 20.0                      1.2      -20.0         47.5
+  quick          100    42.3  -46.1  133.0        9.5         8.8                 43.7                      1.2      -28.9         60.0
+  quick          500    42.3  -46.1  133.0        9.5         8.8                 43.7                      1.2      -28.9         60.0
+  quick         2000    42.3  -46.1  133.0        9.5         8.8                 43.7                      1.2      -28.9         60.0
+patient            4    38.6  -29.2  118.5        8.6         9.6                  4.0                      4.0       -4.0         23.7
+patient           20   298.8   19.0  651.9       66.8        24.8                 20.0                      7.9      -20.0         46.7
+patient          100   460.8   -6.4  991.8      103.0        25.6                100.0                      7.9      -95.0        178.9
+patient          500   422.8  -80.1  971.8       94.5        23.0                137.9                      7.9     -132.9        216.8
+patient         2000   422.8  -80.1  971.8       94.5        23.0                137.9                      7.9     -132.9        216.8
+   book            4    83.9  -22.2  196.5       18.7        16.3                  4.0                      4.0       -4.0         36.9
+   book           20   142.4 -224.8  516.1       31.8         5.7                 20.0                     20.0      -20.0        170.5
+   book          100   399.0 -228.1 1035.5       89.2         4.5                100.0                     73.3      -78.3        291.8
+   book          500   391.6 -259.5 1047.3       87.5         4.0                213.8                     73.3      -78.3        318.3
+   book         2000   391.6 -259.5 1047.3       87.5         4.0                213.8                     73.3      -78.3        318.3

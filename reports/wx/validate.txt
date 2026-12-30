@@ -1,0 +1,25 @@
+== validate: events 2176 days 136 2026-04-01 to 2026-08-14
+odds quality both: 9.3 (4.4 to 13.8)
+odds quality sharp: 10.5 (5.6 to 15.0)
+
+F1: bets 1190 days 136 | average 2.81c (90% 0.77 to 4.85) | p 0.0107 | win 56% at 0.51 | raw-file check: differs in 3
+  month {'2026-04': 5.5, '2026-05': 1.5, '2026-06': 1.5, '2026-07': 1.7, '2026-08': 5.5} | kind {'high': (609, np.float64(1.3)), 'low': (581, np.float64(4.4))}
+  without best 3/5/10 days [np.float64(2.1), np.float64(1.7), np.float64(0.7)] | 2c worse price 0.8
+  size: median contracts at 10% of 5 min 0.2, of 60 min 14.2 | v5 $4/day $31, v5 $20/day $55, v60 $4/day $52, v60 $20/day $49
+
+F1 margin, sharpening only (comparison): bets 1226 days 136 | average 1.91c (90% -0.25 to 3.99) | p 0.0713 | win 59% at 0.56 | raw-file check: differs in 3
+  month {'2026-04': 6.8, '2026-05': 2.0, '2026-06': 1.7, '2026-07': -2.5, '2026-08': 0.6} | kind {'high': (690, np.float64(1.8)), 'low': (536, np.float64(2.0))}
+  without best 3/5/10 days [np.float64(1.1), np.float64(0.7), np.float64(-0.3)] | 2c worse price -0.1
+  size: median contracts at 10% of 5 min 0.2, of 60 min 15.8 | v5 $4/day $50, v5 $20/day $104, v60 $4/day $51, v60 $20/day $219
+
+F2: bets 377 days 129 | average 3.68c (90% 0.34 to 7.15) | p 0.0391 | win 54% at 0.48 | raw-file check: differs in 2
+  month {'2026-04': 4.8, '2026-05': 0.3, '2026-06': 10.1, '2026-07': -2.6, '2026-08': 2.1} | kind {'high': (112, np.float64(5.8)), 'low': (265, np.float64(2.8))}
+  without best 3/5/10 days [np.float64(2.5), np.float64(1.8), np.float64(0.3)] | 2c worse price 1.7
+  size: median contracts at 10% of 5 min 0.1, of 60 min 7.6 | v5 $4/day $21, v5 $20/day $27, v60 $4/day $27, v60 $20/day $462
+
+F2 margin, sharpening only (comparison): bets 284 days 119 | average 3.38c (90% -1.82 to 8.39) | p 0.1308 | win 63% at 0.58 | raw-file check: differs in 1
+  month {'2026-04': 8.5, '2026-05': -1.6, '2026-06': 8.5, '2026-07': -1.7, '2026-08': -3.4} | kind {'high': (120, np.float64(6.4)), 'low': (164, np.float64(1.2))}
+  without best 3/5/10 days [np.float64(1.8), np.float64(0.8), np.float64(-1.4)] | 2c worse price 1.4
+  size: median contracts at 10% of 5 min 0.3, of 60 min 18.9 | v5 $4/day $42, v5 $20/day $81, v60 $4/day $100, v60 $20/day $377
+VERDICT F1: average 2.81c, corrected p 0.0214 -> PASS
+VERDICT F2: average 3.68c, corrected p 0.0391 -> PASS

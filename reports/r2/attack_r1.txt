@@ -1,0 +1,10 @@
+events by reason {'no_curve': 0, 'wide': 91, 'ok': 903} | independent bets 223 | match {'both': 223, 'left_only': 0, 'right_only': 0} | largest difference 0.0
+delay minutes -> average c {1: np.float64(4.97), 2: np.float64(4.65), 5: np.float64(3.87), 15: np.float64(2.99), 60: np.float64(1.81)}
+1c worse price 3.97 2c worse 2.97
+half in day-ahead {0: {'size': 48, 'mean': 0.083}, 6: {'size': 28, 'mean': -0.064}, 12: {'size': 41, 'mean': -0.011}, 15: {'size': 49, 'mean': 0.091}, 18: {'size': 57, 'mean': 0.086}}
+side {'yes': 206, 'no': 17}
+total c 1108 without best 3 / 5 / 10 days, average c [np.float64(3.59), np.float64(2.77), np.float64(0.66)]
+by spread {Interval(0.0, 0.02, closed='right'): {'size': 118, 'mean': 0.061}, Interval(0.02, 0.04, closed='right'): {'size': 50, 'mean': 0.044}, Interval(0.04, 0.08, closed='right'): {'size': 37, 'mean': 0.038}, Interval(0.08, 1.0, closed='right'): {'size': 18, 'mean': 0.015}}
+v5 contracts at 10%: median 1.2000000000000002 share with >=1 0.52 profit at that size, max $4 a day $4/day: $31.45  $20/day: $28.83  $100/day: $87.23  
+v60 contracts at 10%: median 44.300000000000004 share with >=1 0.93 profit at that size, max $4 a day $4/day: $53.07  $20/day: $136.01  $100/day: $181.08  
+baseline, buy any 50-90c favourite: bets 680 average c -3.32

@@ -1,0 +1,77 @@
+rows 303931 events 1866 days 151
+blend weights (market, end range, forecast), first fold {'dayhigh': [1.16, 0.08, 0.09], 'daylow': [1.05, 0.39, 0.14], 'evehigh': [1.08, 0.13, 0.31], 'evelow': [0.96, 0.14, 0.35], 'nighthigh': [1.25, 0.13, 0.15], 'nightlow': [1.16, 0.19, 0.16]}
+odds quality against the market (x1000, above 0 = better), with 90% range
+high [-7, 0) 6746 {'market+forecast': '14 (5,22)', 'forecast only': '-147 (-173,-121)', 'market sharpened': '10 (2,17)'}
+high [0, 5) 5699 {'market+forecast': '12 (4,21)', 'forecast only': '-179 (-206,-153)', 'market sharpened': '10 (3,17)'}
+high [5, 11) 6801 {'market+forecast': '19 (11,27)', 'forecast only': '-232 (-257,-205)', 'market sharpened': '19 (10,26)'}
+high [11, 14) 3451 {'market+forecast': '19 (10,28)', 'forecast only': '-260 (-289,-230)', 'market sharpened': '20 (11,29)'}
+high [14, 17) 3462 {'market+forecast': '10 (4,16)', 'forecast only': '-325 (-354,-295)', 'market sharpened': '11 (6,17)'}
+high [17, 20) 3436 {'market+forecast': '7 (1,13)', 'forecast only': '-362 (-392,-328)', 'market sharpened': '7 (1,13)'}
+high [20, 24) 4566 {'market+forecast': '11 (6,16)', 'forecast only': '-412 (-438,-385)', 'market sharpened': '10 (5,15)'}
+low [-7, 0) 3535 {'market+forecast': '8 (-10,26)', 'forecast only': '-121 (-164,-75)', 'market sharpened': '5 (-3,13)'}
+low [0, 5) 2832 {'market+forecast': '3 (-15,21)', 'forecast only': '-157 (-202,-110)', 'market sharpened': '8 (-1,16)'}
+low [5, 11) 2520 {'market+forecast': '9 (-6,22)', 'forecast only': '-252 (-300,-206)', 'market sharpened': '12 (1,22)'}
+low [11, 14) 1304 {'market+forecast': '16 (2,30)', 'forecast only': '-459 (-522,-398)', 'market sharpened': '22 (11,32)'}
+low [14, 17) 1709 {'market+forecast': '7 (-2,15)', 'forecast only': '-432 (-490,-377)', 'market sharpened': '6 (-3,14)'}
+low [17, 20) 1923 {'market+forecast': '12 (3,20)', 'forecast only': '-413 (-467,-365)', 'market sharpened': '9 (1,17)'}
+low [20, 24) 2629 {'market+forecast': '10 (0,19)', 'forecast only': '-378 (-430,-330)', 'market sharpened': '11 (4,17)'}
+               model                           when  margin  bets  days  net_c   lo    hi   ret  price  yes  high   low    01    02    03    11    12
+0    market+forecast                       any time     0.0  1815   151    3.4  1.7   5.0   6.6    0.5  0.7   4.4   1.7   4.7   4.8   1.4   3.8   2.5
+1    market+forecast                       any time     0.0  1620   151    3.0  1.2   4.9   6.1    0.5  0.8   3.1   2.8   4.1   5.3   0.7   2.6   2.0
+2    market+forecast                       any time     0.1   952   150    4.9  2.4   7.5  10.0    0.5  0.9   4.2   5.6   8.5   6.2   3.4   3.1   1.1
+3    market+forecast                       any time     0.1   431   125   11.3  7.7  14.8  24.5    0.5  0.9   7.2  12.9  13.7  11.1  13.4  -3.9   3.5
+4    market+forecast                  5 fixed times     0.0  1197   151    3.3  1.4   5.3   6.0    0.5  0.7   4.2   1.5   1.5   5.3   1.9   4.2   3.7
+5    market+forecast                  5 fixed times     0.0   661   144    5.2  2.2   8.4  10.5    0.5  0.9   5.4   5.1   0.7  10.0   3.5   2.0   7.8
+6    market+forecast                  5 fixed times     0.1   299   115    9.1  4.4  13.4  18.9    0.5  0.9   3.0  12.9   8.6  14.5   8.8 -21.3   5.8
+7    market+forecast                  5 fixed times     0.1   135    69   12.3  4.2  20.8  26.6    0.5  0.9   4.6  15.3   0.7  26.3   8.1 -38.5   1.9
+8    market+forecast  within 30 min of new forecast     0.0  1071   150    2.8  0.3   5.2   5.4    0.5  0.7   3.2   1.6   2.9   4.5   3.2   0.8  -0.4
+9    market+forecast  within 30 min of new forecast     0.0   578   142    3.0 -0.3   6.3   6.2    0.5  0.9   1.7   5.2   9.3   1.8   4.9  -6.2  -3.2
+10   market+forecast  within 30 min of new forecast     0.1   257   104    4.6 -0.0   9.1  10.0    0.5  0.9   2.7   6.6   5.8   8.3   7.1  -8.1 -13.6
+11   market+forecast  within 30 min of new forecast     0.1   117    71    4.5 -3.4  12.3   9.9    0.5  1.0   5.3   3.9  -6.3  12.7   7.4 -29.3 -21.2
+12   market+forecast                 evening before     0.0  1492   150    3.9  2.1   5.5   7.5    0.5  0.6   5.1   1.6   5.0   5.8   2.4   3.0   2.6
+13   market+forecast                 evening before     0.0   890   148    4.2  1.7   6.7   9.1    0.5  0.8   5.0   3.3   3.9   9.1   2.1   4.4  -1.8
+14   market+forecast                 evening before     0.1   421   130    5.0  0.8   9.3  11.5    0.4  0.9   4.9   5.1   4.0   9.7   3.0  11.5  -6.6
+15   market+forecast                 evening before     0.1   215    94    8.6  3.0  14.3  19.7    0.4  0.9   7.5   9.1   5.5  11.7  10.5  -0.4  -9.3
+16   market+forecast                      event day     0.0  1572   151    1.9  0.2   3.7   3.3    0.6  0.7   1.8   2.0   1.8   3.8   0.6   0.1   2.7
+17   market+forecast                      event day     0.0  1191   151    1.8 -0.1   3.9   3.2    0.6  0.8   1.0   3.4   1.1   3.4   1.8  -2.6   3.4
+18   market+forecast                      event day     0.1   543   145    4.3  1.6   7.2   7.9    0.5  0.8   2.0   7.1   5.4   6.5   2.2   3.9   3.4
+19   market+forecast                      event day     0.1   182    90    7.9  2.7  12.7  16.8    0.5  0.8  -2.0  11.0   9.8   8.3   8.2  -8.2   4.4
+20     forecast only                       any time     0.0  1858   151   -2.5 -4.0  -0.7  -6.1    0.4  0.5  -4.0   0.1   1.3  -8.3   1.3  -3.8  -4.9
+21     forecast only                       any time     0.0  1858   151   -2.4 -4.1  -0.6  -6.1    0.4  0.5  -4.1   0.3   1.8  -8.2   0.7  -4.0  -4.4
+22     forecast only                       any time     0.1  1857   151   -2.4 -4.0  -0.7  -6.2    0.4  0.5  -3.8  -0.1   1.3  -5.7  -0.5  -6.0  -3.8
+23     forecast only                       any time     0.1  1854   151   -1.1 -2.7   0.7  -3.0    0.4  0.5  -2.2   0.7   2.8  -2.3  -2.2  -3.3  -1.5
+24     forecast only                  5 fixed times     0.0  1816   151   -2.7 -4.4  -0.7  -6.6    0.4  0.4  -2.3  -3.3   0.8  -6.8  -1.4  -3.7  -3.1
+25     forecast only                  5 fixed times     0.0  1810   151   -2.4 -4.1  -0.4  -6.0    0.4  0.4  -2.2  -2.7   2.0  -6.3  -1.5  -3.3  -3.8
+26     forecast only                  5 fixed times     0.1  1798   151   -2.0 -3.6  -0.2  -5.2    0.4  0.4  -2.4  -1.2   1.8  -3.7  -1.9  -3.6  -4.1
+27     forecast only                  5 fixed times     0.1  1750   151   -1.6 -3.2   0.3  -4.3    0.4  0.4  -2.4  -0.1   1.8  -1.2  -2.1  -5.2  -3.7
+28     forecast only  within 30 min of new forecast     0.0  1728   151   -2.1 -3.8  -0.2  -5.0    0.4  0.5  -3.0  -0.3   2.4  -6.3  -0.4  -8.0  -0.1
+29     forecast only  within 30 min of new forecast     0.0  1674   151   -1.7 -3.5   0.1  -4.2    0.4  0.5  -2.7   0.4   3.6  -6.8  -0.2  -7.8   0.6
+30     forecast only  within 30 min of new forecast     0.1  1580   151   -1.1 -2.9   0.9  -2.7    0.4  0.5  -1.4  -0.1   5.6  -6.3  -0.9  -6.9   1.7
+31     forecast only  within 30 min of new forecast     0.1  1327   151   -1.1 -3.1   1.1  -2.9    0.4  0.5  -1.7   0.8   4.5  -6.6  -1.7  -3.9   2.3
+32     forecast only                 evening before     0.0  1746   150   -2.4 -4.1  -0.7  -5.9    0.4  0.5  -3.9   0.4   1.3  -8.1   1.3  -3.7  -5.6
+33     forecast only                 evening before     0.0  1746   150   -2.5 -4.2  -0.7  -6.1    0.4  0.5  -4.1   0.5   1.8  -8.0   0.7  -4.7  -5.0
+34     forecast only                 evening before     0.1  1733   150   -2.5 -4.2  -0.6  -6.3    0.4  0.5  -3.8  -0.1   1.0  -5.7  -0.5  -6.0  -4.3
+35     forecast only                 evening before     0.1  1638   150   -1.0 -2.7   1.0  -2.6    0.4  0.5  -2.2   1.5   3.3  -2.4  -1.8  -4.1  -1.6
+36     forecast only                      event day     0.0  1836   151   -5.5 -6.8  -4.1 -16.2    0.3  0.3  -6.7  -3.5  -3.0  -7.3  -5.3  -7.9  -5.3
+37     forecast only                      event day     0.0  1831   151   -5.2 -6.5  -3.8 -15.5    0.3  0.3  -6.1  -3.6  -2.5  -6.7  -5.3  -7.5  -5.1
+38     forecast only                      event day     0.1  1824   151   -5.2 -6.5  -3.7 -15.6    0.3  0.3  -6.3  -3.2  -2.5  -5.9  -5.3  -7.9  -5.7
+39     forecast only                      event day     0.1  1812   151   -5.0 -6.4  -3.6 -15.4    0.3  0.3  -6.1  -3.2  -2.9  -5.9  -6.1  -3.4  -6.2
+40  market sharpened                       any time     0.0  1802   151    1.1 -1.0   3.0   2.4    0.4  0.9   1.8  -0.2  -3.3   6.8   1.3   2.5  -2.7
+41  market sharpened                       any time     0.0  1580   151    2.9  0.8   4.9   5.9    0.5  0.9   3.2   2.4   1.0   5.0   4.1   2.6  -0.1
+42  market sharpened                       any time     0.1   911   149    3.8  1.2   6.2   7.1    0.5  0.9   3.8   3.7   3.9   2.6   5.1   4.4   2.5
+43  market sharpened                       any time     0.1   297   122    7.2  3.3  11.3  13.7    0.5  0.9   4.2   9.0   7.2   3.4   9.6  17.7   6.2
+44  market sharpened                  5 fixed times     0.0  1001   151    2.0 -0.2   4.4   3.8    0.5  0.9   1.2   3.8  -3.7   5.3   0.6   4.3   3.7
+45  market sharpened                  5 fixed times     0.0   539   146    7.9  4.9  11.0  14.6    0.5  0.9   8.5   6.9  -0.2  11.9   5.6   2.7  18.7
+46  market sharpened                  5 fixed times     0.1   184    97    5.4 -0.2  10.8   9.8    0.6  0.9   2.0   9.1   0.0   9.7   4.3 -19.2  13.2
+47  market sharpened                  5 fixed times     0.1    39    31    5.9 -5.6  17.2  12.1    0.5  0.9  -1.5  11.1  -1.6  18.8  -6.1   NaN   5.4
+48  market sharpened  within 30 min of new forecast     0.0   809   150    3.6  0.8   6.2   7.4    0.5  0.9   3.3   4.7   0.7   6.6   4.8   1.6   0.5
+49  market sharpened  within 30 min of new forecast     0.0   400   139    5.5  1.5   9.2  10.7    0.5  1.0   3.4  11.7   7.2   6.7   6.7   1.2  -0.1
+50  market sharpened  within 30 min of new forecast     0.1   143    81    5.5 -1.0  11.7  10.1    0.5  1.0   3.7  10.9   5.2   8.8   7.4  -5.0  -6.0
+51  market sharpened                 evening before     0.0  1152   150    2.3 -0.2   4.6   5.3    0.4  1.0   2.6   1.5  -3.6   8.1   1.8   4.8  -1.2
+52  market sharpened                 evening before     0.0   638   146    5.3  2.3   8.4  11.4    0.5  1.0   5.8   4.3  -0.8   8.9   7.8  13.0  -3.4
+53  market sharpened                 evening before     0.1   247   115    6.1  1.3  11.1  12.2    0.5  1.0   4.2   8.4   1.8  11.3   9.8  12.7  -7.0
+54  market sharpened                 evening before     0.1    40    35    7.8 -6.4  20.8  14.8    0.5  1.0   8.8   6.6  -8.2  26.0   8.0  52.8 -29.3
+55  market sharpened                      event day     0.0  1583   151    0.7 -1.3   2.6   1.3    0.6  0.8   0.5   1.2  -2.0   4.1   2.0  -1.0  -0.9
+56  market sharpened                      event day     0.0  1217   151    2.7  0.5   4.8   4.7    0.6  0.9   1.9   4.4   0.3   4.4   3.4   0.2   4.0
+57  market sharpened                      event day     0.1   554   144    3.5  0.8   6.3   6.3    0.6  0.9   1.9   5.8   5.1   3.3   2.4   4.9   3.3
+58  market sharpened                      event day     0.1   127    79    4.3 -2.3  10.4   9.2    0.5  0.8  -1.7   6.5   3.2  -2.9   9.4  15.3   8.6

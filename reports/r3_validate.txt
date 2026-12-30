@@ -1,0 +1,15 @@
+== validate: listed events 2176, with quotes 2176, usable 2176, days 136
+BETS 956 on 136 days | average 0.74c (90% -1.92 to 3.29) | p 0.3249 | win 62.0% at price 0.597 | return 1.2%
+VERDICT FAIL
+second code: match {'both': 956, 'left_only': 0, 'right_only': 0} largest difference 0.0
+odds quality gain x1000: 7.0 (0.8 to 12.7)
+by month {'2026-04': (190, np.float64(6.5)), '2026-05': (212, np.float64(2.0)), '2026-06': (216, np.float64(0.1)), '2026-07': (216, np.float64(-5.1)), '2026-08': (122, np.float64(1.1))}
+by kind {'high': (577, np.float64(0.2)), 'low': (379, np.float64(1.5))}
+by hour {'0': (309, np.float64(-0.2)), '6': (205, np.float64(3.0)), '12': (180, np.float64(-0.0)), '15': (137, np.float64(0.4)), '18': (125, np.float64(0.7))}
+by series {'KXHIGHAUS': (60, np.float64(6.2)), 'KXHIGHCHI': (72, np.float64(-1.9)), 'KXHIGHDEN': (47, np.float64(4.8)), 'KXHIGHLAX': (67, np.float64(-10.2)), 'KXHIGHMIA': (71, np.float64(3.6)), 'KXHIGHNY': (54, np.float64(2.7)), 'KXHIGHPHIL': (80, np.float64(6.9)), 'KXHIGHTDAL': (58, np.float64(-7.9)), 'KXHIGHTHOU': (68, np.float64(-2.0)), 'KXLOWTAUS': (41, np.float64(7.7)), 'KXLOWTCHI': (62, np.float64(-5.7)), 'KXLOWTDEN': (55, np.float64(5.7)), 'KXLOWTLAX': (73, np.float64(3.3)), 'KXLOWTMIA': (54, np.float64(-5.9)), 'KXLOWTNYC': (42, np.float64(-1.1)), 'KXLOWTPHIL': (52, np.float64(8.3))}
+by yes side {'False': (25, np.float64(4.7)), 'True': (931, np.float64(0.6))}
+delay minutes {1: np.float64(0.74), 2: np.float64(0.56), 5: np.float64(0.22), 15: np.float64(0.04), 60: np.float64(-0.51)}
+without best 3/5/10 days [np.float64(-0.03), np.float64(-0.55), np.float64(-1.81)]
+size v5: median 0.8, >=1 0.47; $4/day $31.73; $20/day $54.10; $100/day $-156.23;
+size v60: median 19.1, >=1 0.90; $4/day $16.17; $20/day $104.44; $100/day $-139.78;
+baseline, every 50-90c favourite: bets 1847 average c -2.1

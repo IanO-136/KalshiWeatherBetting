@@ -1,0 +1,18 @@
+confirm: events 903 days 92
+                     0       1
+rule                R1      R2
+bets               223     665
+days                87      92
+net_c            4.969   0.819
+lo               0.941   -1.46
+hi               9.254   3.146
+ret              8.353   1.247
+price            0.595   0.656
+win             65.919  67.669
+p                0.024   0.285
+usd_at_4_a_day  31.936   4.864
+gain             7.751   7.972
+g_lo             0.331   0.758
+g_hi            14.926  14.972
+holm             0.048   0.285
+PASS              True   False

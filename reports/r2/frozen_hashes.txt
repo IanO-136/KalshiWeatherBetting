@@ -1,0 +1,3 @@
+d71119e9f9f3f60bdbfa33ba179e5dfadccd5c0bd72a6109d84a08f86cd268fd *EXPERIMENTS.md
+12ce0e1338a58c3258fc846f18d3e6367226ef6a2db0abb7d9ea074da21be9c3 *research/frozen_r2.json
+6c7adca16b5d19975895cad444d632e585c4645e7f17ffd34d7e7075559f69a8 *research/r2_confirm.py
